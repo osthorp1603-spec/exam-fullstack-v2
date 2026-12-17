@@ -16,6 +16,8 @@ import { estructuradatosparcial2 } from "./estructuradatos/parcial2.js";
 import { estructuradatosparcial3 } from "./estructuradatos/parcial3.js";
 ///////////////////////////////////////////////////////////////////////////////////////
 import { diagnosticoyredesparcial2 } from "./diagnosticoyredes/parcial2.js";
+import { diagnosticoyredesparcial3 } from "./diagnosticoyredes/parcial3.js";
+////////////////////////////////////////////////////////////////////////////////////////////
 
 import { patronesparcial2 } from "./patrones/parcial2.js";
 
@@ -54,7 +56,8 @@ export const examenes = {
     },
 
     "Diagnostico y redes":{
-        "Parcial II": diagnosticoyredesparcial2
+        "Parcial II": diagnosticoyredesparcial2,
+        "Parcial III": diagnosticoyredesparcial3
     },
     
     "Patrones de diseño":{
