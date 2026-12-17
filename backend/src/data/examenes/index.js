@@ -4,7 +4,8 @@ import { desarrolloWebParcial3 } from "./desarrolloweb/parcial3.js";
 /////////////////////////////////////////////////////////////////////////
 import { fundamentosProgramacionParcial1 } from "./fundamentosprogramacion/parcial1.js";
 import { fundamentosProgramacionParcial2 } from "./fundamentosprogramacion/parcial2.js";
-
+import { fundamentosProgramacionParcial3 } from "./fundamentosprogramacion/parcial3.js";
+/////////////////////////////////////////////////////////////////////////////////////////////
 //faltas producto1 parcial 1
 import { producto2Pacial2 } from "./producto2/parcial2.js";
 import { producto2Pacial3 } from "./producto2/parcial3.js";
@@ -37,7 +38,8 @@ export const examenes = {
 
     "Fundamentos programacion": {
         "Parcial I": fundamentosProgramacionParcial1,
-        "Parcial II": fundamentosProgramacionParcial2
+        "Parcial II": fundamentosProgramacionParcial2,
+        "Parcial III": fundamentosProgramacionParcial3
     },
 
     "Producto II": {
