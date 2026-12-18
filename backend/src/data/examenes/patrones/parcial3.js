@@ -1,7 +1,6 @@
-
 export const patronesparcial3 = [
   {
-    enunciado: `1. Un estudiante construyó un diagrama de actividad para una compra en supermercado.<br><br>
+    enunciado: `Un estudiante construyó un diagrama de actividad para una compra en supermercado.<br><br>
     El flujo quedó así:<br><br>
     <span style="color:darkorange">
     Inicio → Selección de productos → Pago → Factura → Fin
@@ -19,7 +18,7 @@ export const patronesparcial3 = [
   },
 
   {
-    enunciado: `2. Un estudiante elaboró un diagrama de actividad para el registro en una plataforma educativa.<br><br>
+    enunciado: `Un estudiante elaboró un diagrama de actividad para el registro en una plataforma educativa.<br><br>
     El flujo quedó así:<br><br>
     <span style="color:darkorange">
     Inicio → Ingreso de datos → Creación de cuenta → Envío de confirmación → Fin
@@ -37,7 +36,7 @@ export const patronesparcial3 = [
   },
 
   {
-    enunciado: `3. Un estudiante creó un diagrama de secuencia para una biblioteca virtual.<br><br>
+    enunciado: `Un estudiante creó un diagrama de secuencia para una biblioteca virtual.<br><br>
     El proceso quedó así:<br><br>
     <span style="color:darkorange">
     Estudiante → Plataforma → Descarga del libro → Consulta de disponibilidad
@@ -54,7 +53,7 @@ export const patronesparcial3 = [
   },
 
   {
-    enunciado: `4. En un sistema hospitalario el flujo quedó así:<br><br>
+    enunciado: `En un sistema hospitalario el flujo quedó así:<br><br>
     <span style="color:darkorange">
     Paciente selecciona horario → Sistema consulta disponibilidad → Sistema registra cita
     </span><br><br>
@@ -70,7 +69,7 @@ export const patronesparcial3 = [
   },
 
   {
-    enunciado: `5. En el desarrollo de un videojuego se tiene la siguiente clase Personaje:<br><br>
+    enunciado: `En el desarrollo de un videojuego se tiene la siguiente clase Personaje:<br><br>
     <span style="color:darkorange">
     nombre<br>
     vida<br>
@@ -95,7 +94,7 @@ export const patronesparcial3 = [
   },
 
   {
-    enunciado: `6. El constructor de la clase Personaje en Python recibe los siguientes parámetros:<br><br>
+    enunciado: `El constructor de la clase Personaje en Python recibe los siguientes parámetros:<br><br>
     <span style="color:darkorange">
     nombre, vida, arma
     </span><br><br>
@@ -114,7 +113,7 @@ export const patronesparcial3 = [
   },
 
   {
-    enunciado: `7. El diseño de la clase Personaje establece que debe existir el método:<br><br>
+    enunciado: `El diseño de la clase Personaje establece que debe existir el método:<br><br>
     <span style="color:blue">
     mostrar_estado()
     </span><br><br>
@@ -130,7 +129,7 @@ export const patronesparcial3 = [
   },
 
   {
-    enunciado: `8. En un sistema de videojuego se tiene un diagrama de casos de uso que representa las funcionalidades disponibles para el usuario.<br><br>
+    enunciado: `En un sistema de videojuego se tiene un diagrama de casos de uso que representa las funcionalidades disponibles para el usuario.<br><br>
     Entre los casos de uso definidos se encuentran:<br><br>
     <span style="color:darkorange">
     Iniciar partida<br>
@@ -150,7 +149,7 @@ export const patronesparcial3 = [
   },
 
   {
-    enunciado: `9. La empresa exige que el proyecto Python tenga la siguiente estructura:<br><br>
+    enunciado: `La empresa exige que el proyecto Python tenga la siguiente estructura:<br><br>
     <span style="color:darkorange">
     videojuego/<br>
     ├── main.py<br>
@@ -169,7 +168,7 @@ export const patronesparcial3 = [
   },
 
   {
-    enunciado: `10. Un desarrollador escribió bloques de código repetidos en varios archivos para mostrar el nombre, la vida, el arma, el nivel y la energía de un personaje.<br><br>
+    enunciado: `Un desarrollador escribió bloques de código repetidos en varios archivos para mostrar el nombre, la vida, el arma, el nivel y la energía de un personaje.<br><br>
     La guía del proyecto establece que toda esa información debe mostrarse mediante un único método llamado:<br><br>
     <span style="color:blue">
     mostrar_estado()
