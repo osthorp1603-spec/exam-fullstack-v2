@@ -4,7 +4,7 @@ export const modelamientoparcial3 = [
         La estructura no permite que un estudiante tenga varias materias sin repetir sus datos.<br><br>
         <b>¿Qué es más probable?</b>`,
         opciones: [
-            "ESTUDIANTE debería tener una clave foránea hacia MATERIA y con eso basta.",
+            "ESTUDIANTE debería tener una clave foránea hacia MATERIA y con eso basta..",
             "El problema se resuelve cambiando el tipo de dato de materia_id a VARCHAR.",
             "Una relación N:M no se puede representar con solo dos tablas; se necesita una tabla intermedia que contenga las claves foráneas de ambas."
         ],
