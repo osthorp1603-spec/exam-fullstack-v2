@@ -9,11 +9,11 @@ export const patronesparcial3 = [
         <span style="color:blue">¿Pago aprobado?</span><br><br>
         <b>¿Qué elemento hace falta en el diagrama?</b>`,
         opciones: [
-            "Un nodo de decisión para representar los posibles resultados del pago.",
             "Una clase que almacene los productos seleccionados.",
+            "Un nodo de decisión para representar los posibles resultados del pago.",
             "Un actor que represente al sistema de facturación."
         ],
-        correcta: "a"
+        correcta: "b"
     },
     {
         enunciado: `Un estudiante elaboró un diagrama de actividad para el registro en una plataforma educativa.<br><br>
@@ -25,11 +25,11 @@ export const patronesparcial3 = [
         <span style="color:blue">¿Datos completos?</span><br><br>
         <b>¿Qué debe incorporar el estudiante?</b>`,
         opciones: [
-            "Una decisión que permita validar los datos antes de crear la cuenta.",
             "Una actividad que elimine los datos ingresados por el usuario.",
-            "Un actor adicional que se encargue de crear la cuenta."
+            "Un actor adicional que se encargue de crear la cuenta.",
+            "Una decisión que permita validar los datos antes de crear la cuenta."
         ],
-        correcta: "a"
+        correcta: "c"
     },
     {
         enunciado: `Un estudiante creó un diagrama de secuencia para una biblioteca virtual.<br><br>
@@ -54,11 +54,11 @@ export const patronesparcial3 = [
         El escenario establece que primero se deben consultar los horarios disponibles y después el paciente puede seleccionar uno.<br><br>
         <b>¿Qué debe corregir el estudiante?</b>`,
         opciones: [
-            "Eliminar la selección de horarios del proceso.",
             "Consultar los horarios disponibles antes de permitir su selección.",
+            "Eliminar la selección de horarios del proceso.",
             "Registrar la cita antes de consultar la disponibilidad."
         ],
-        correcta: "b"
+        correcta: "a"
     },
     {
         enunciado: `En el desarrollo de un videojuego se tiene la siguiente clase Personaje:<br><br>
@@ -78,10 +78,10 @@ export const patronesparcial3 = [
         <b>¿Cuál es el problema?</b>`,
         opciones: [
             "La clase tiene atributos adicionales que no deberían utilizarse.",
-            "El código no incluye todos los atributos definidos para la clase.",
-            "La clase debería convertirse en un diagrama de secuencia."
+            "La clase debería convertirse en un diagrama de secuencia.",
+            "El código no incluye todos los atributos definidos para la clase."
         ],
-        correcta: "b"
+        correcta: "c"
     },
     {
         enunciado: `El constructor de la clase Personaje en Python recibe los siguientes parámetros:<br><br>
@@ -94,11 +94,11 @@ export const patronesparcial3 = [
         </span><br><br>
         <b>¿Qué debe hacer el desarrollador?</b>`,
         opciones: [
-            "Actualizar el constructor para recibir e inicializar los nuevos atributos.",
             "Eliminar todos los atributos anteriores de la clase.",
+            "Actualizar el constructor para recibir e inicializar los nuevos atributos.",
             "Crear un diagrama de actividad para reemplazar el constructor."
         ],
-        correcta: "a"
+        correcta: "b"
     },
     {
         enunciado: `El diseño de la clase Personaje establece que debe existir el método:<br><br>
@@ -109,10 +109,10 @@ export const patronesparcial3 = [
         <b>¿Cuál es la causa más probable?</b>`,
         opciones: [
             "El método fue definido correctamente, pero el programa no necesita ejecutarlo.",
-            "El método no fue implementado en la clase Personaje.",
-            "El constructor tiene demasiados parámetros."
+            "El constructor tiene demasiados parámetros.",
+            "El método no fue implementado en la clase Personaje."
         ],
-        correcta: "b"
+        correcta: "c"
     },
     {
         enunciado: `En un sistema de videojuego se tiene un diagrama de casos de uso que representa las funcionalidades disponibles para el usuario.<br><br>
@@ -126,11 +126,11 @@ export const patronesparcial3 = [
         Sin embargo, en el diagrama solamente aparecen los casos de uso Iniciar partida y Seleccionar personaje.<br><br>
         <b>¿Qué debe corregir el estudiante?</b>`,
         opciones: [
-            "Agregar los casos de uso que faltan para representar todas las funcionalidades solicitadas.",
             "Eliminar el actor que representa al jugador.",
+            "Agregar los casos de uso que faltan para representar todas las funcionalidades solicitadas.",
             "Convertir cada caso de uso en un atributo de la clase Personaje."
         ],
-        correcta: "a"
+        correcta: "b"
     },
     {
         enunciado: `La empresa exige que el proyecto Python tenga la siguiente estructura:<br><br>
@@ -144,10 +144,10 @@ export const patronesparcial3 = [
         <b>¿Qué debe corregir el estudiante?</b>`,
         opciones: [
             "Cambiar los nombres de los atributos de la clase Personaje.",
-            "Separar las clases en los archivos y carpetas establecidos por la empresa.",
-            "Eliminar el archivo main.py porque no debe existir en Python."
+            "Eliminar el archivo main.py porque no debe existir en Python.",
+            "Separar las clases en los archivos y carpetas establecidos por la empresa."
         ],
-        correcta: "b"
+        correcta: "c"
     },
     {
         enunciado: `Un desarrollador escribió bloques de código repetidos en varios archivos para mostrar el nombre, la vida, el arma, el nivel y la energía de un personaje.<br><br>
@@ -157,10 +157,10 @@ export const patronesparcial3 = [
         </span><br><br>
         <b>¿Qué principio de programación se está incumpliendo?</b>`,
         opciones: [
-            "El principio DRY, porque se está repitiendo código que podría reutilizarse mediante un método.",
             "El principio de herencia, porque todos los personajes deben tener diferentes clases.",
+            "El principio DRY, porque se está repitiendo código que podría reutilizarse mediante un método.",
             "El patrón Factory, porque todos los métodos deben estar en archivos separados."
         ],
-        correcta: "a"
+        correcta: "b"
     }
 ];
