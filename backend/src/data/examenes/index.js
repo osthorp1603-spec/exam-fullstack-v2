@@ -21,10 +21,14 @@ import { diagnosticoyredesparcial3 } from "./diagnosticoyredes/parcial3.js";
 ////////////////////////////////////////////////////////////////////////////////////////////
 
 import { patronesparcial2 } from "./patrones/parcial2.js";
+import { patronesparcial3 } from "./patrones/parcial3.js";
 
 import { modelamientoparcial2 } from "./modelamiento/parcial2.js";
+import { modelamientoparcial3 } from "./modelamiento/parcial3.js";
+
 
 import { programacionparcial2 } from "./programacionI/parcial2.js";
+import { programacionparcial3 } from "./programacionI/parcial3.js";
 
 import { logicaparcial2 } from "./logica/parcial2.js";
 
@@ -63,15 +67,19 @@ export const examenes = {
     },
     
     "Patrones de diseño":{
-        "Parcial II": patronesparcial2
+        "Parcial II": patronesparcial2,
+        "Parcial III": patronesparcial3
     },
 
     "Modelamiento base de datos":{
-        "Parcial II": modelamientoparcial2
+        "Parcial II": modelamientoparcial2,
+        "Parcial III": modelamientoparcial3
+
     },
 
     "Programacion I": {
-        "Parcial II": programacionparcial2
+        "Parcial II": programacionparcial2,
+        "Parcial III": programacionparcial3
     },
 
     "Logica matematicas":{
