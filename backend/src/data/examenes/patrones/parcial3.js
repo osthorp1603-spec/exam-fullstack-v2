@@ -1,5 +1,5 @@
 
-const patronesparcial3 = [
+export const patronesparcial3 = [
   {
     enunciado: `1. Un estudiante construyó un diagrama de actividad para una compra en supermercado.<br><br>
     El flujo quedó así:<br><br>
