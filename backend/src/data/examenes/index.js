@@ -31,6 +31,7 @@ import { programacionparcial2 } from "./programacionI/parcial2.js";
 import { programacionparcial3 } from "./programacionI/parcial3.js";
 
 import { logicaparcial2 } from "./logica/parcial2.js";
+import { logicaparcial3 } from "./logica/parcial3.js";
 
 
 export const examenes = {
@@ -83,7 +84,8 @@ export const examenes = {
     },
 
     "Logica matematicas":{
-        "Parcial II": logicaparcial2
+        "Parcial II": logicaparcial2,
+        "Parcial III": logicaparcial3
     }
 
 };
