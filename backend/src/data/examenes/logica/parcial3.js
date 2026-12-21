@@ -50,9 +50,9 @@ export const logicaparcial3 = [
         opciones: [
             "10000",
             "10001",
-            "10001"
+            "10010"
         ],
-        correcta: "c"
+        correcta: "b"
     },
     {
         enunciado: `Realice la siguiente resta binaria:<br><br>
@@ -77,42 +77,36 @@ export const logicaparcial3 = [
         correcta: "a"
     },
     {
-        enunciado: `Un desarrollador encuentra el siguiente valor:<br><br>
-    <span style="color:blue">#00FF67</span><br><br>
-    <b>¿Dónde es más común encontrar este formato?</b>`,
+        enunciado: `Realice la siguiente suma hexadecimal:<br><br>
+    <span style="color:blue">2F + 1A</span><br><br>
+    <b>¿Cuál es el resultado correcto?</b>`,
         opciones: [
-            "Direcciones IP",
-            "Direcciones MAC",
-            "Colores utilizados en diseño web"
+            "49",
+            "4A",
+            "39"
         ],
-        correcta: "c"
+        correcta: "a"
     },
     {
-        enunciado: `Un técnico encuentra el siguiente valor:<br><br>
-    <span style="color:blue">0x67576</span><br><br>
+        enunciado: `Realice la siguiente resta hexadecimal:<br><br>
+    <span style="color:blue">5A - 2F</span><br><br>
+    <b>¿Cuál es el resultado correcto?</b>`,
+        opciones: [
+            "2A",
+            "2B",
+            "3B"
+        ],
+        correcta: "b"
+    },
+    {
+        enunciado: `Un desarrollador encuentra el siguiente valor:<br><br>
+    <span style="color:blue">#494050</span><br><br>
     <b>¿Qué representa más probablemente este valor?</b>`,
         opciones: [
-            "Un número decimal",
-            "Un número hexadecimal",
-            "Un número binario"
+            "Un color en formato hexadecimal utilizado en diseño web",
+            "Una dirección MAC",
+            "Una dirección IP"
         ],
-        correcta: "b"
-    },
-    {
-        enunciado: `Un técnico necesita identificar la dirección de red aplicando una operación <span style="color:blue">AND</span>.<br><br>
-
-    Dirección IP:<br>
-    <span style="color:blue">11000000.10101000.00000001.01100100</span><br><br>
-
-    Máscara:<br>
-    <span style="color:blue">11111111.11111111.11111111.00000000</span><br><br>
-
-    <b>¿Cuál es el resultado de la operación AND?</b>`,
-        opciones: [
-            "11000000.10101000.00000001.11111111",
-            "11000000.10101000.00000001.00000000",
-            "11000000.10101000.00000000.00000000"
-        ],
-        correcta: "b"
+        correcta: "a"
     }
 ];
